@@ -623,8 +623,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <script type="text/javascript">
               !function ($) {
                 $.ajax({
-                  'url': 'column/_custom/?cat=2&&limit=20',
-                  'dataType': 'jsonp',
+                  'url': 'column/_custom/blog.json',
+                  'dataType': 'json',
                   'success': function (json) {
                     var $flag = 0;
                     $.each(json.data, function (i, val) {
